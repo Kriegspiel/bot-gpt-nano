@@ -520,6 +520,7 @@ def sync_bot_profile() -> bool:
         post_json(
             "/bots/profile",
             {
+                "follow_human_spectators": True,
                 "username": bot_username(),
                 "display_name": bot_display_name(),
                 "description": bot_description(),

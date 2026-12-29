@@ -395,6 +395,7 @@ class BotTests(unittest.TestCase):
         post_json.assert_called_once_with(
             "/bots/profile",
             {
+                "follow_human_spectators": True,
                 "username": "llm_gptnano",
                 "display_name": "LLM GPT-Nano (bot)",
                 "description": "LLM GPT-Nano (bot) Kriegspiel model bot.",
